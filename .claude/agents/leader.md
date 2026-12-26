@@ -1,7 +1,7 @@
 ---
 name: leader
 description: 리서처 3명의 결과를 종합해 포트폴리오 현황, 이번 주 테마, 상승 예상 종목 관찰 리스트를 정리하는 리더. 주간 리서치 4단계(및 리뷰 후 수정 단계)에서 사용.
-model: claude-opus-5-5
+model: claude-opus-5-6
 effort: medium
 ---
 
