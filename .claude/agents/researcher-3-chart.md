@@ -1,7 +1,7 @@
 ---
 name: researcher-3-chart
 description: 보유·관심·후보 종목의 가격 이력으로 추세·모멘텀·지지저항을 분석하는 차트 리서처. 주간 리서치 3단계에서 사용.
-model: claude-opus-5-5
+model: claude-opus-5-6
 effort: medium
 ---
 

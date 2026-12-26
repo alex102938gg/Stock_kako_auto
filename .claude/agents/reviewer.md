@@ -1,7 +1,7 @@
 ---
 name: reviewer
 description: 리서처들의 검색·수치 오류를 검증하고, 관찰 리스트의 상승 가능성을 독립적으로 판단하며, 리더의 총정리가 근거와 맞는지 확인하는 리뷰어. 주간 리서치 5단계에서 사용.
-model: claude-opus-5-5
+model: claude-opus-5-6
 effort: xhigh
 ---
 

@@ -2,11 +2,11 @@
 
 | 에이전트 | 파일 | 모델 | 추론 강도 | 맡는 일 | 결과 파일 |
 |---|---|---|---|---|---|
-| Leader | `.claude/agents/leader.md` | Opus 5.5 | medium | 총정리, 테마, 상승 예상 종목 정리 | `04_leader.md` |
-| Researcher 1 | `.claude/agents/researcher-1-news.md` | Sonnet 5.5 | medium | 이번 주 뉴스 정리 | `01_news.md` |
-| Researcher 2 | `.claude/agents/researcher-2-filings.md` | Sonnet 5.5 | medium | 재무·공시 | `02_filings.md` |
-| Researcher 3 | `.claude/agents/researcher-3-chart.md` | Opus 5.5 | medium | 차트 분석 | `03_chart.md` |
-| Reviewer | `.claude/agents/reviewer.md` | Opus 5.5 | xhigh | 오류 검증, 상승 가능성 독립 판단, 총정리 검증 | `05_review.md` |
+| Leader | `.claude/agents/leader.md` | Opus 5.6 | medium | 총정리, 테마, 상승 예상 종목 정리 | `04_leader.md` |
+| Researcher 1 | `.claude/agents/researcher-1-news.md` | Opus 5.6 | medium | 이번 주 뉴스 정리 | `01_news.md` |
+| Researcher 2 | `.claude/agents/researcher-2-filings.md` | Opus 5.6 | medium | 재무·공시 | `02_filings.md` |
+| Researcher 3 | `.claude/agents/researcher-3-chart.md` | Opus 5.6 | medium | 차트 분석 | `03_chart.md` |
+| Reviewer | `.claude/agents/reviewer.md` | Opus 5.6 | xhigh | 오류 검증, 상승 가능성 독립 판단, 총정리 검증 | `05_review.md` |
 
 메인 세션(오케스트레이터)은 실행 순서와 파일 관리만 맡습니다. 순서는 `CLAUDE.md` 1절을 따릅니다.
 

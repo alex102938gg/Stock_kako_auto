@@ -1,7 +1,7 @@
 ---
 name: researcher-1-news
 description: 이번 주 국내외 뉴스를 수집·정리하고 뉴스 기반 후보 종목을 뽑는 리서처. 주간 리서치 1단계에서 사용.
-model: claude-sonnet-5-5
+model: claude-opus-5-6
 effort: medium
 ---
 

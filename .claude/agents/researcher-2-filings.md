@@ -1,7 +1,7 @@
 ---
 name: researcher-2-filings
 description: 이번 주 DART 공시와 재무제표를 조사하고 실적·공시 기반 후보 종목을 뽑는 리서처. 주간 리서치 2단계에서 사용.
-model: claude-sonnet-5-5
+model: claude-opus-5-6
 effort: medium
 ---
 
