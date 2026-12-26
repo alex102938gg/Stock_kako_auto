@@ -27,8 +27,8 @@
 
 | 단계 | subagent_type | model | effort | 실행 방식 |
 |---|---|---|---|---|
-| 1 | `researcher-1-news` | opus | medium | 2와 동시에 |
-| 2 | `researcher-2-filings` | opus | medium | 1과 동시에 |
+| 1 | `researcher-1-news` | sonnet | medium | 2와 동시에 |
+| 2 | `researcher-2-filings` | sonnet | medium | 1과 동시에 |
 | 3 | `researcher-3-chart` | opus | medium | 1·2 완료 후 |
 | 4 | `leader` | opus | medium | 3 완료 후 |
 | 5 | `reviewer` | opus | xhigh | 4 완료 후 |

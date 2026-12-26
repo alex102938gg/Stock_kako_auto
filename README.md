@@ -9,8 +9,8 @@ CLAUDE.md                 전체 흐름, 포트폴리오, 규칙, 일정, 출력
 AGENTS.md                 에이전트 역할·모델·넘겨주는 형식
 .claude/agents/           에이전트별 지침 (모델·추론 강도는 frontmatter)
   leader.md               Opus 5.6 / medium
-  researcher-1-news.md    Opus 5.6 / medium
-  researcher-2-filings.md Opus 5.6 / medium
+  researcher-1-news.md    Sonnet 5.6 / medium
+  researcher-2-filings.md Sonnet 5.6 / medium
   researcher-3-chart.md   Opus 5.6 / medium
   reviewer.md             Opus 5.6 / xhigh
 scripts/indicators.py     차트 지표 계산 (표준 라이브러리만 사용)
